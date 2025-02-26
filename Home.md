@@ -10,3 +10,7 @@ Right now we consist of _2_ team members:
 Unfortunately, Lucas will be leaving the project soon, and the team will be in desperate need of another developer. That's where **YOU** come in!
 
 To get started, go through each page to get an understanding of how exactly the game works and how **you** can begin your contributions to the game.
+
+## * Installation & Setup
+## * Project Structure
+## * How To Contribute
