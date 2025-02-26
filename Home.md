@@ -11,6 +11,6 @@ Unfortunately, Lucas will be leaving the project soon, and the team will be in d
 
 To get started, go through each page to get an understanding of how exactly the game works and how **you** can begin your contributions to the game.
 
-### *Installation & Setup
-### *Project Structure
-### *How To Contribute
+### *  Installation & Setup
+### *  Project Structure
+### *  How To Contribute
