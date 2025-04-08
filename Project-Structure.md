@@ -10,63 +10,65 @@
 ***
 
 ### **2. Enemy/** *(All assets related to the Enemy)*
-   - `SFX/` *(Gunshots, zombie growls, footsteps, etc.)*
-   - `Music/` *(Background music and theme tracks)*
+   - `Miscellaneuos/` Old Scripts used for the original enemies in the game, nothing to worry about
+   - `SciFiWarriorPBRHPolyart/` Prefab used for the Enemies in-game
 
 ***
 
-### **3. Materials/** *(Holds all material assets for rendering)*
+### **3. Materials/** *(The only ones that need attention are):*
+   - `friction` Used for Player Movement Physics
+   - `Wall Material.mat` Used to make out-of-bounds walls transparent
 
 ***
 
-### **4. Prefabs/** *(Reusable game objects, reducing redundancy)*
-   - `Enemies/` *(Zombie, robots, ghosts, etc.)*
-   - `Weapons/` *(Gun models, projectile bullets)*
-   - `Props/` *(Environment details like barricades, obstacles)*
+### **4. Prefabs/** *(Assets that don't need its own category)*
+   - `Art/` Assets used for the _unused_ Laboratory level assets 
+   - `Fantasy Skybox FREE/` Asset used for the Skybox in-game
+   - `Main Menu/` Assets used for the Main Menu
+   - `Samples/` ProBuilder stuff, nothing important
+   - `VolumetricLines/` Used for the lasers of the Laser Gun
 
 ***
 
-### **5. Scenes/** *(Organized game levels and UI screens)*
-   - `MainMenu.unity` *(Main menu UI)*
-   - `Level_1.unity` *(First level of the game)*
-   - `GameOver.unity` *(Game over screen)*
+### **5. Scenes/** *(Game levels and UI)*
+   - `MainMenu.unity` Main menu UI
+   - `SmarterEnemyScene` Demo level of the game
 
 ***
 
-### **6. Scripts/** *(All game logic categorized)*
+### **6. Scripts/**
+#### **Enemy**
+   - `EnemyAI.cs` Controls the behavior of an enemy AI, including movement, attacking, and taking damage.
+   - `EnemyShooter.cs` Handles the shooting behavior of an enemy, including raycasting and bullet trails.
+   - `EnemySpawner.cs` Handles spawning enemies in the game at random positions within a defined area.
+
 #### **Player**
-   - `PlayerController.cs` *(Handles movement, shooting, interactions)*
-   - `PlayerHealth.cs` *(Manages player health and damage)*
-   - `PlayerWeapons.cs` *(Handles weapon switching, firing, reloading)*
-
-#### **Enemies**
-   - `EnemyAI.cs` *(Handles enemy pathfinding and attack logic)*
-   - `EnemySpawner.cs` *(Controls enemy spawning frequency and location)*
-   - `EnemyShooter.cs` *(Handles shooting for ranged enemies)*
-
-#### **Game Management**
-   - `GameManager.cs` *(Controls game state, timers, win/lose conditions)*
-   - `LevelCompleteCheck.cs` *(Tracks enemy kills and level progression)*
-   - `Leaderboard.cs` *(Manages score tracking and leaderboards)*
+   - `MoveCamera.cs` Updates the camera's position to match a target position every frame.
+   - `PlayerCam.cs` Controls the player's camera and mouse look functionality.   
+   - `PlayerDamage.cs` Handles the player's health, damage, death, and game over behavior.
+   - `PlayerMovement.cs` Handles all player movement, including walking, sprinting, jumping, crouching, sliding, and air control.
+   - `Sliding.cs` Manages the player's sliding mechanic, including movement, timer, and scaling.
 
 #### **UI**
-   - `MainMenuUI.cs` *(Handles menu navigation, start, exit)*
+   - `MainMenu.cs` *(Handles menu navigation, start, exit)*
    - `HUD.cs` *(Displays health, ammo, score in-game)*
 
 ***
 
-### **7. Shaders/** *(Custom shaders for visuals, effects, and post-processing)*
+### **7. Settings/** *(Built-in Unity scriptable objects used for the game's graphics)*
 
 ***
 
-### **8. Textures/** *(Images and sprite sheets for UI, environment, and characters)*
+### **8. Sounds/** *(Music used throughout the game)*
+   - `Sounds/Dr. Robotnik's Mean Bean Machine - 2 Player Vs.mp3` Song used for the Main Menu (Song Name: [Dr. Robotnik's Mean Bean Machine - 2 Player Vs](https://www.youtube.com/watch?v=2558kyUsDE8))
+   - `Sounds/youtube_9HfgjgyxlLk_audio.mp3` Song used for the Pause Menu (Song Name: [Yakuza 0 OST - Substories Track (Apathy/Guitar Riff) Extended](https://www.youtube.com/watch?v=4dA7xyeTDXg))
+   - `Sounds/youtube_9HfgjgyxlLk_audio.mp3` Song used for the Demo Level (Song Name: [Crush 40 - I Am... All Of Me](https://www.youtube.com/watch?v=NucG0kD3pkg))
+   - `Sounds/youtube_OzGvRyGbVao_audio.mp3` Song used for the Game Over Screen (Song Name: [Mario Kart DS OST - Boss Battle](https://www.youtube.com/watch?v=OzGvRyGbVao))
 
 ***
 
-### **9. VFX/** *(Particle systems for explosions, blood splatter, etc.)*
+***
 
----
+### **9. Weapons/** *(All assets used for the in-game weapons, besides scripts)*
 
-### **3. Physics Settings** *(Adjust gravity, collision detection)*
-
-### **4. Input Manager** *(Define keyboard, controller inputs)*
+***
