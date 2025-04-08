@@ -1,6 +1,6 @@
 # Project Structure
 
-## **Assets/, Hiearchy placement in Unity** *(Main directory for game content)*
+## **Assets/, Hiearchy placement in Unity**
 ### **1. Animations/** *(Contains all animation-related assets)*
    - `GameRestart/` Animator controller for the Restart Animation, Player --> Canvas --> GameRestart--> Animator
    - `Restart Animation/` Plays when the player is at 0HP, inside the GameRestart animator controller
