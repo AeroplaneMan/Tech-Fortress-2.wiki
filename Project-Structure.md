@@ -1,6 +1,6 @@
 # Project Structure
 
-## **Assets/, Hiearchy placement in Unity**
+## **Assets/, Hierarchy placement in Unity**
 ### **1. Animations/** *(Contains all animation-related assets)*
    - `GameRestart/` Animator controller for the Restart Animation, Player --> Canvas --> GameRestart--> Animator.
    - `Restart Animation/` Plays when the player is at 0HP, inside the GameRestart animator controller.
@@ -10,7 +10,7 @@
 ***
 
 ### **2. Enemy/** *(All assets related to the Enemy)*
-   - `Miscellaneuos/` Old Scripts used for the original enemies in the game, nothing to worry about.
+   - `Miscellaneous/` Old Scripts used for the original enemies in the game, nothing to worry about.
    - `SciFiWarriorPBRHPolyart/` Prefab used for the Enemies in-game.
 
 ***
